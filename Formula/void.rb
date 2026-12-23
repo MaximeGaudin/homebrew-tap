@@ -5,17 +5,17 @@
 class Void < Formula
   desc "One inbox for everything — unified messaging CLI"
   homepage "https://github.com/MaximeGaudin/void"
-  version "1.2.0"
+  version "1.3.0"
   license "AGPL-3.0-only"
 
   on_macos do
     on_arm do
-      url "https://github.com/MaximeGaudin/void/releases/download/1.2.0/void-darwin-arm64.tar.gz"
-      sha256 "93bdae3095efb746e5e5737beef34054990de938e4e4db75ecc096dd2c535e58"
+      url "https://github.com/MaximeGaudin/void/releases/download/1.3.0/void-darwin-arm64.tar.gz"
+      sha256 "1e2b93a2fc8585434637e07fa973401a4cec49db428cbb11d4aa4621b7f168de"
     end
     on_intel do
-      url "https://github.com/MaximeGaudin/void/releases/download/1.2.0/void-darwin-amd64.tar.gz"
-      sha256 "b70d91250b3ff6e1eb56c664d80b0052b9a345a643cc8d05c4292e059bd5b11e"
+      url "https://github.com/MaximeGaudin/void/releases/download/1.3.0/void-darwin-amd64.tar.gz"
+      sha256 "0872e24a247ba32109b544d733a73f9e32bb264de32d78ade8c6bdb0abe96bfb"
     end
   end
 
